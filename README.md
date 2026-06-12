@@ -4,7 +4,7 @@ A Software Developer and B.Tech student passionate about **Backend Development, 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/varshityagi) 
-[![Portfolio](https://varshit.dev](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://varshit.dev)
+# 🌐 Portfolio: https://varshit.dev
 
 # Tech Stack:
 ## 🚀 Languages
