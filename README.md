@@ -1,17 +1,13 @@
-# 💫 Hii, there! 👋
+# Hii, there! 👋.... I'm **Varshit Tyagi**,
 
-I'm **Varshit Tyagi**, a Software Developer and B.Tech student passionate about **Backend Development, Mobile Development, Artificial Intelligence, System Design, and Distributed Systems**. I enjoy building scalable applications, designing clean architectures, and solving complex engineering challenges. My primary stack includes **Java, Kotlin, Flutter, Spring Boot, Next.js, React, MongoDB, PostgreSQL, Docker, and Git**. I'm constantly learning, exploring new technologies, and refining my skills to build efficient, reliable, and impactful software.
-
-🌐 **Portfolio:** https://varshit.dev
-
+A Software Developer and B.Tech student passionate about **Backend Development, Mobile Development, Artificial Intelligence, System Design, and Distributed Systems**. I enjoy building scalable applications, designing clean architectures, and solving complex engineering challenges. My primary stack includes **Java, Kotlin, Flutter, Spring Boot, Next.js, React, MongoDB, PostgreSQL, Docker, and Git**. I'm constantly learning, exploring new technologies, and refining my skills to build efficient, reliable, and impactful software.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/varshityagi) 
+[![Portfolio]([https://varshit.dev](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white))](https://varshit.dev)
 
-# 💻 Tech Stack:
-# 💻 Tech Stack
-
-### 🚀 Languages
+# Tech Stack:
+## 🚀 Languages
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
@@ -21,7 +17,10 @@ I'm **Varshit Tyagi**, a Software Developer and B.Tech student passionate about 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 
 ### 📱 Mobile Development
+![Android](https://img.shields.io/badge/Android-%233DDC84.svg?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
 ### 🌐 Frontend Development
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
