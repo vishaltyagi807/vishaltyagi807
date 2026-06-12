@@ -1,10 +1,10 @@
 # Hii, there! 👋.... I'm **Varshit Tyagi**,
 
 A Software Developer and B.Tech student passionate about **Backend Development, Mobile Development, Artificial Intelligence, System Design, and Distributed Systems**. I enjoy building scalable applications, designing clean architectures, and solving complex engineering challenges. My primary stack includes **Java, Kotlin, Flutter, Spring Boot, Next.js, React, MongoDB, PostgreSQL, Docker, and Git**. I'm constantly learning, exploring new technologies, and refining my skills to build efficient, reliable, and impactful software.
+##### 🌐 Portfolio: https://varshit.dev
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/varshityagi) 
-# 🌐 Portfolio: https://varshit.dev
 
 # Tech Stack:
 ## 🚀 Languages
