@@ -1,15 +1,16 @@
 # Hii, there! 👋.... I'm **Varshit Tyagi**,
 
-A Software Developer and B.Tech student passionate about **Backend Development, Mobile Development, Artificial Intelligence, System Design, and Distributed Systems**. I enjoy building scalable applications, designing clean architectures, and solving complex engineering challenges. My primary stack includes **Java, Kotlin, Flutter, Spring Boot, Next.js, React, MongoDB, PostgreSQL, Docker, and Git**. I'm constantly learning, exploring new technologies, and refining my skills to build efficient, reliable, and impactful software.
+A Software Developer and B.Tech student passionate about **Backend Development, Mobile Development, Artificial Intelligence, System Design, and Distributed Systems**. I enjoy building scalable applications, designing clean architectures, and solving complex engineering challenges. My primary stack includes **Java, Kotlin, Go, Flutter, Spring Boot, Next.js, React, MongoDB, PostgreSQL, Docker, and Git**. I'm constantly learning, exploring new technologies, and refining my skills to build efficient, reliable, and impactful software.
 ##### 🌐 Portfolio: https://varshit.dev
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/varshityagi) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varshityagi) 
 
 # Tech Stack:
 ## 🚀 Languages
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -44,9 +45,9 @@ A Software Developer and B.Tech student passionate about **Backend Development, 
 ### ☁️ Cloud & Hosting
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
+![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7)
 ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
 
 ### 🛠️ DevOps & Tools
@@ -61,14 +62,15 @@ A Software Developer and B.Tech student passionate about **Backend Development, 
 
 ### 🎨 Design
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6)
+![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=%23FF61F6)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vishaltyagi807&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=vishaltyagi807&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=12)
 <!-- ![](https://github-readme-stats.shion.dev/api?username=vishaltyagi807&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=vishaltyagi807&theme=transparent&hide_border=true)<br/>
+![](https://streak-stats.demolab.com/?user=vishaltyagi807&theme=transparent&hide_border=true)<br/> -->
 
-<!---
+<!--
 [![](https://komarev.com/ghpvc/?username=vishaltyagi807&icon=0&color=0)](https://visitcount.itsvg.in)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Proudly created with GPRM ( https://gprm.itsvg.in )
+-->
